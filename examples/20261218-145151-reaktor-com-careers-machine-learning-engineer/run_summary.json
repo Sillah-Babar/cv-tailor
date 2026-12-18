@@ -1,0 +1,63 @@
+{
+  "job_source": "https://www.reaktor.com/careers/machine-learning-engineer",
+  "company": "Reaktor",
+  "job_title": "Machine Learning Engineer",
+  "review_rounds": 1,
+  "max_rounds": 3,
+  "final_route": "approved",
+  "approved": true,
+  "review_history": [
+    {
+      "round": 1,
+      "draft_number": 1,
+      "decision": "approved",
+      "route": "approved",
+      "unsupported_claims": [],
+      "feedback": "The CV is accurate, fully supported by the profile, and well-tailored to the job requirements, highlighting production deployment, AWS experience, and specific quantitative achievements."
+    }
+  ],
+  "keyword_coverage": {
+    "keywords": [
+      "Machine Learning Engineer",
+      "production-grade AI services",
+      "deploying machine learning models",
+      "infrastructure-as-code",
+      "AWS",
+      "Python",
+      "SQL",
+      "scalable machine learning architecture",
+      "software engineer"
+    ],
+    "covered": [
+      "Machine Learning Engineer",
+      "AWS",
+      "Python",
+      "SQL"
+    ],
+    "missing": [
+      "production-grade AI services",
+      "deploying machine learning models",
+      "infrastructure-as-code",
+      "scalable machine learning architecture",
+      "software engineer"
+    ],
+    "ratio": 0.444
+  },
+  "facts_not_in_profile": [],
+  "latex_issues": [],
+  "cover_letter_saved": true,
+  "cover_letter_words": 280,
+  "job_warnings": [],
+  "drafts_saved": 1,
+  "duration_s": 156.3,
+  "model_calls": {
+    "job_agent": 4,
+    "cv_agent": 5,
+    "cover_letter_agent": 5
+  },
+  "models": {
+    "cv_agent": "jwwqblcgkizlhxjjbkcp",
+    "job_agent": "jwwqblcgkizlhxjjbkcp",
+    "cover_letter_agent": "jwwqblcgkizlhxjjbkcp"
+  }
+}

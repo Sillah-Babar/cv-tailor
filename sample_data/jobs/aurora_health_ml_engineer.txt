@@ -1,0 +1,24 @@
+Machine Learning Engineer - Aurora Health Tech Oy (Oulu, hybrid)
+
+Aurora Health Tech builds software that helps Nordic hospitals plan staff and beds. We are looking
+for a Machine Learning Engineer to take our forecasting models from notebooks to reliable services.
+
+What you will do
+- Build, deploy and monitor ML models for patient flow forecasting
+- Turn prototypes into production services (Python, FastAPI, Docker)
+- Own our MLOps setup: experiment tracking, model registry, data quality checks
+- Work closely with clinicians and product owners
+
+What we expect
+- 2+ years of hands-on experience with Python and machine learning in production
+- Experience with Docker and a major cloud platform (AWS preferred)
+- Solid SQL skills
+- Good communication skills in English; Finnish is a plus
+
+Nice to have
+- Experience with time series forecasting
+- Knowledge of Kubernetes or Terraform
+- Interest in healthcare
+
+We offer a hybrid model with an office in central Oulu, occupational health care, and a lunch benefit.
+Contact: Maria Lehto, Head of Data (recruiting@aurora-health.example)

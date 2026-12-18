@@ -1,0 +1,20 @@
+Source: sample_data/jobs/kide_payments_data_engineer.txt
+
+Data Engineer - Kide Payments (Helsinki)
+Kide Payments processes card payments for 3,000 Finnish merchants. Our data team is growing and we
+need a Data Engineer to build the pipelines behind fraud detection and merchant reporting.
+Responsibilities
+- Design and maintain batch and streaming data pipelines (Airflow, Kafka)
+- Model data in our PostgreSQL and BigQuery warehouses
+- Build data quality monitoring and alerting
+- Support data scientists with clean, documented datasets
+Requirements
+- Strong SQL and Python
+- Experience with Airflow or a similar orchestrator
+- Experience with a cloud data warehouse (BigQuery, Snowflake or Redshift)
+- Understanding of data modelling and testing
+Bonus
+- Kafka or other streaming technologies
+- dbt
+- Payments or fintech experience
+Location: Helsinki office, 3 days a week. Language: English.

@@ -1,0 +1,11 @@
+# Real job postings used to test the job reader (checked 2026-12-18; postings may close later).
+# One link per line: python run.py --job <link>
+https://www.reaktor.com/careers/machine-learning-engineer
+https://job-boards.greenhouse.io/gitlab/jobs/8955474002
+https://job-boards.greenhouse.io/discord/jobs/8942144002
+https://boards.greenhouse.io/figma/jobs/5707966004?gh_jid=5707966004
+https://jobs.lever.co/palantir/10dfc8bc-99ad-4ca2-ab76-853cb90a92c2
+https://jobs.ashbyhq.com/openai/240d459b-696d-43eb-8497-fab3e56ecd9b
+https://jobs.ashbyhq.com/notion/1fc309c8-da20-4ff2-84c7-8b863ece2b0a
+https://careers.futurice.com/jobs/8892459-ai-business-insight-consultant
+https://duunitori.fi/tyopaikat/tyo/tampereen-yliopisto-tenure-track-position-information-security-assistant-professor-associate-professor-or-professor-2-positions-tenure-track-tehtavat-tietoturva-2-tehtavaa-sdsuu-20766114

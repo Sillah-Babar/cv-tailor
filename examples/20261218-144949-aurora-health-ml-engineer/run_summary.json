@@ -1,0 +1,69 @@
+{
+  "job_source": "sample_data/jobs/aurora_health_ml_engineer.txt",
+  "company": "Aurora Health Tech Oy",
+  "job_title": "Machine Learning Engineer",
+  "review_rounds": 1,
+  "max_rounds": 3,
+  "final_route": "approved",
+  "approved": true,
+  "review_history": [
+    {
+      "round": 1,
+      "draft_number": 1,
+      "decision": "approved",
+      "route": "approved",
+      "unsupported_claims": [],
+      "feedback": "The CV is accurate, well-tailored to the job posting, and all claims, including the metrics from the notes, are fully supported by the profile."
+    }
+  ],
+  "keyword_coverage": {
+    "keywords": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "AWS",
+      "SQL",
+      "MLOps",
+      "experiment tracking",
+      "model registry",
+      "data quality checks",
+      "time series forecasting",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "covered": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "AWS",
+      "SQL",
+      "MLOps",
+      "experiment tracking",
+      "data quality checks",
+      "Kubernetes"
+    ],
+    "missing": [
+      "model registry",
+      "time series forecasting",
+      "Terraform"
+    ],
+    "ratio": 0.75
+  },
+  "facts_not_in_profile": [],
+  "latex_issues": [],
+  "cover_letter_saved": true,
+  "cover_letter_words": 212,
+  "job_warnings": [],
+  "drafts_saved": 1,
+  "duration_s": 131.9,
+  "model_calls": {
+    "job_agent": 4,
+    "cv_agent": 5,
+    "cover_letter_agent": 5
+  },
+  "models": {
+    "cv_agent": "jwwqblcgkizlhxjjbkcp",
+    "job_agent": "jwwqblcgkizlhxjjbkcp",
+    "cover_letter_agent": "jwwqblcgkizlhxjjbkcp"
+  }
+}

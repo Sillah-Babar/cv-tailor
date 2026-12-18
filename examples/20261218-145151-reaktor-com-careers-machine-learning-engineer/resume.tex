@@ -1,0 +1,79 @@
+% Uses resume.cls (the same class as my own Overleaf CV)
+
+\usepackage[left=0.4 in,top=0.2in,right=0.4 in,bottom=0.4in]{geometry}
+\name{Alex Example} % Fictional sample person for testing CV Tailor
+
+\begin{document}
+{\bf Email: alex.example@example.com | LinkedIn: linkedin.com/in/alex-example \\
+| GitHub: github.com/alex-example | Phone: +358 40 000 0000}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{EXPERIENCE}
+\textbf{Machine Learning Engineer (part time)} \hfill Sep 2024 -- Present\\
+\textbf{Northwind Analytics} [Python, PyTorch, scikit-learn, Docker, AWS] \hfill \textit{Oulu, Finland}
+\begin{itemize}
+\itemsep -3pt
+\item Built and deployed a production-grade customer churn model using gradient boosting, increasing retention team outreach hit rate from 21\% to 34\% over six months.
+\item Deployed models as Docker images to AWS ECS via a FastAPI service, handling approximately 5,000 requests per day.
+\item Established MLOps practices by setting up experiment tracking with MLflow and implementing weekly data quality checks with Great Expectations.
+\end{itemize}
+
+\textbf{Data Analyst} \hfill Jun 2023 -- Aug 2024\\
+\textbf{Kumpula Retail Group} [SQL, Python, Power BI, Airflow] \hfill \textit{Helsinki, Finland}
+\begin{itemize}
+\itemsep -3pt
+\item Automated daily sales reporting pipelines using SQL and Airflow, reducing manual workload for the analytics team by approximately 6 hours per week.
+\end{itemize}
+
+\textbf{Software Developer Intern} \hfill May 2022 -- Aug 2022\\
+\textbf{Pixelworks Oy} [JavaScript, React, Node.js] \hfill \textit{Tampere, Finland}
+\begin{itemize}
+\itemsep -3pt
+\item Developed UI components for a customer self-service portal using React.
+\item Improved software quality by writing unit tests with Jest and resolving accessibility issues.
+\end{itemize}
+\end{rSection}
+
+\begin{rSection}{PROJECTS}
+\textbf{Manual Assistant (thesis prototype)}\\
+\begin{itemize}
+\itemsep -3pt
+\item Developed a RAG chatbot over 2,000 pages of technical manuals using LangChain, Qdrant, and a local Llama model.
+\item Improved answer accuracy from 62\% to 81\% on a 150-question test set by implementing hybrid search (BM25 + vectors) and a reranker; evaluated using Ragas.
+\end{itemize}
+
+\textbf{Bird Sound Classifier}\\
+\begin{itemize}
+\itemsep -3pt
+\item Built a CNN in PyTorch to recognize 20 Finnish bird species based on spectrograms.
+\end{itemize}
+\end{rSection}
+
+\begin{rSection}{EDUCATION}
+\textbf{MSc Computer Science and Engineering} \hfill 2024 - present\\
+\textbf{University of Oulu, Finland}
+\begin{itemize}
+\itemsep -3pt
+\item Applied Computing major; thesis focused on retrieval-augmented generation for technical manuals.
+\end{itemize}
+
+\textbf{BSc Software Engineering} \hfill 2019 - 2023\\
+\textbf{Tampere University of Applied Sciences}
+\end{rSection}
+
+\begin{rSection}{CERTIFICATIONS}
+\item AWS Certified Cloud Practitioner | 2024
+\item DeepLearning.AI: Machine Learning Specialization | 2023
+\end{rSection}
+
+\begin{rSection}{SKILLS}
+\item \textbf{Languages}: Python, SQL, JavaScript
+\item \textbf{Machine Learning}: PyTorch, scikit-learn, LangChain, Ragas, MLflow
+\item \textbf{Cloud \& Data}: AWS (ECS, S3), Docker, Airflow, Qdrant, PostgreSQL
+\item \textbf{Languages}: English (fluent), Finnish (intermediate, B1)
+\end{rSection}
+
+\end{document}

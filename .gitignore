@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# private: the real CV and every run made with it
+resumes/
+output/
+
+# course material that is not ours to publish
+docs/*.pdf
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# other
+*.zip
+.DS_Store

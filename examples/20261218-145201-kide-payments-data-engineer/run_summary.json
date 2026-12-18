@@ -1,0 +1,73 @@
+{
+  "job_source": "sample_data/jobs/kide_payments_data_engineer.txt",
+  "company": "Kide Payments",
+  "job_title": "Data Engineer",
+  "review_rounds": 2,
+  "max_rounds": 3,
+  "final_route": "approved",
+  "approved": true,
+  "review_history": [
+    {
+      "round": 1,
+      "draft_number": 1,
+      "decision": "revise",
+      "route": "revise",
+      "unsupported_claims": [],
+      "feedback": "1. Reorder Experience: The Machine Learning Engineer role is more recent (Sep 2024 - Present) and must come before the Data Analyst role (Jun 2023 - Aug 2024).\n2. Enhance Experience: The job posting emphasizes data pipelines and reporting. The draft should include the \"Built Power BI dashboards for 40 store managers\" and \"Wrote demand forecasting notebooks in Python (pandas, statsmodels)\" from the Data Analyst role.\n3. Enhance Experience: For the MLE role, include the \"Built and deployed a customer churn model\" and \"Packaged models as Docker images and deployed them to AWS ECS with a FastAPI service\" to demonstrate engineering and deployment skills.\n4. Education: The MSc entry is missing the 'Applied Computing major' and the thesis detail, which is relevant for showing technical depth."
+    },
+    {
+      "round": 2,
+      "draft_number": 2,
+      "decision": "approved",
+      "route": "approved",
+      "unsupported_claims": [],
+      "feedback": "The CV is accurate, follows the profile strictly, and is well-tailored to the Data Engineer role by highlighting Airflow, SQL, and data quality experience. All previous feedback has been implemented."
+    }
+  ],
+  "keyword_coverage": {
+    "keywords": [
+      "SQL",
+      "Python",
+      "Airflow",
+      "BigQuery",
+      "PostgreSQL",
+      "data modelling",
+      "Kafka",
+      "dbt",
+      "fintech",
+      "data quality monitoring"
+    ],
+    "covered": [
+      "SQL",
+      "Python",
+      "Airflow",
+      "PostgreSQL"
+    ],
+    "missing": [
+      "BigQuery",
+      "data modelling",
+      "Kafka",
+      "dbt",
+      "fintech",
+      "data quality monitoring"
+    ],
+    "ratio": 0.4
+  },
+  "facts_not_in_profile": [],
+  "latex_issues": [],
+  "cover_letter_saved": true,
+  "cover_letter_words": 222,
+  "job_warnings": [],
+  "drafts_saved": 2,
+  "duration_s": 141.8,
+  "model_calls": {
+    "job_agent": 6,
+    "cv_agent": 7,
+    "cover_letter_agent": 4
+  },
+  "models": {
+    "cv_agent": "jwwqblcgkizlhxjjbkcp",
+    "job_agent": "jwwqblcgkizlhxjjbkcp",
+    "cover_letter_agent": "jwwqblcgkizlhxjjbkcp"
+  }
+}
